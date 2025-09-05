@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+    document.write("Hello World");
+    const animal = ["Dog", "Cat", "Elephant", "Tiger", "Lion", "Zebra", "Giraffe", "Monkey", "Panda", "Kangaroo"];
+    document.write("<br>");
+    document.write("First Animal: " + animal[0] + "<br>Last Animal: " + animal[9]);
+    document.write("<br>");
+    document.write(animal.slice(2, 6));
+    document.write("<br>");
+    document.write(animal.length);
+    document.write("<br>");
+
+    for (let i = 0; i < animal.length; i++) {
+        document.write(animal[i] + "    ");
+        for (let j = 0; j < animal[i].length; j++) {
+            document.write(animal[i][j]);
+        }
+        document.write("<br>");
+    }
+
+    document.write("<br><br>Numbers Array Manipulation<br>");
+    let numbers = [100, 200, 300, 400, 500];
+    document.write(numbers + "<br>");
+    numbers[0] = 500;
+    numbers[4] = 100;
+    document.write(numbers + "<br>");
+    for (let k = 0; k < numbers.length; k++) {
+        numbers[k] = numbers[k] - 5;
+    }
+    document.write(numbers + "<br>");
+
+    document.write("<br><br>Food Array Manipulation<br>");
+    let food = ["Pizza", "Burger", "Pasta", "Salad"];
+    food.splice(2, 0, "Fries");
+    document.write(food + "<br>");
+    food.splice(0, 1);
+    document.write(food + "<br>");
+    document.write(food.slice(1, 3) + "<br>");
+    let food2 = ['Soda', 'Ice Cream'];
+    food.splice(2, 0, food2);
+    document.write(food + "<br>");
+    let friesindex = food.indexOf("Fries");
+    document.write("Fries is at index: " + friesindex + "<br>");
+</script>
